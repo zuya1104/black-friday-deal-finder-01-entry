@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Verdict — real deals, checked today</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with prices checked at the stores on 28 Nov 2026, and an honest verdict on whether each deal is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">✓</span>
+    <div>
+      <h1>Black Friday <span>Verdict</span></h1>
+      <p class="tagline">Real deals, checked at the store — and an honest call on whether each one is really a deal.</p>
+    </div>
+  </div>
+  <p class="checked-line">Prices checked <strong>Sat 28 Nov 2026, 07:15 WIB</strong> at each store or in a deals source naming the store. Prices move — verify at the store before you buy.</p>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Sale summary"></section>
+
+  <section class="compare" id="compare" aria-label="Same product, every store"></section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="chips" id="categories" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="">Any verdict</option>
+          <option value="true">True deal</option>
+          <option value="good">Good price</option>
+          <option value="routine">Routine sale</option>
+          <option value="weak">Weak — wait</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <noscript><p class="empty">This deal finder needs JavaScript to search and filter its 38 checked deals. Enable JavaScript and reload.</p></noscript>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match those filters. Loosen the discount or clear the search.</p>
+
+  <footer class="method">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><strong class="v-true">TRUE DEAL</strong> — 40% off or more against a usual price the store itself showed, and the sale price is at or near the lowest tracked this year.</li>
+      <li><strong class="v-good">GOOD PRICE</strong> — 20–39% off a real usual price. Worth buying if you wanted it anyway.</li>
+      <li><strong class="v-routine">ROUTINE SALE</strong> — 10–19% off. The kind of cut that comes back every few weeks.</li>
+      <li><strong class="v-weak">WEAK — WAIT</strong> — under 10% off. The “deal” is mostly the sticker.</li>
+    </ul>
+    <p>Every deal names its store, its sale and usual price, when the price was checked, and the source that showed it. Where a store’s “was” price looks inflated, the card says so — the verdict is judged on the sale price itself, not the claimed saving. Sources: Best Buy, Walmart, Amazon and Target Black Friday ads and listings via The Shortcut, TradingView/Benzinga, Flash Deal Feed, svrdeals.com and TechResearchOnline, read 28 Nov 2026. Streaming prices from the services’ own offers. This site is an independent finder, not affiliated with any store.</p>
+  </footer>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
